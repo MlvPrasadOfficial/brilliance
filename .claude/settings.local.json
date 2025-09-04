@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss init:*)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30/**)",
+      "Bash(conda activate:*)",
+      "Bash(conda init:*)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30/**)",
+      "Bash(ollama list:*)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30/**)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30/**)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30/**)",
+      "Bash(python:*)",
+      "Bash(npm run dev:*)",
+      "Bash(pip install:*)",
+      "Bash(curl:*)",
+      "Read(/C:\\PROJECT_CLAUDE_AUG30\\frontend\\src/**)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

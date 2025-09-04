@@ -1,0 +1,36 @@
+I want to create a end to end project for my resume
+
+1. it should have a frontend ui in typescript, modern glassmorphism 
+2. it should have a backend in fast api
+3. the frontend has a home ui
+4. the home ui has a glassmorphism design navbar with title "agentic Brilliance" and a modern csv styled icon
+5. the home has 2 columns
+6. the left columns has 2 vertical glassmorphism cards
+7. the right column has a single horizontal glassmorphism card
+8. the left column upper card has a title "Upload your data" and a modern upload icon and also a button to preview the data
+9 the lower card is a rag chat box with pinecone as vector db and local llm installed in ollama as llm
+10. the right column has 7 agents (all are complete langchain agents and they are connected via langraph)
+11 mcp integrated into project and also langsmith for tracing everything
+12. the 7 agents are 
+    a . data agent - to upload and process the data
+                  1. give upload success status
+                  2. give pinecone connection status
+                  3. give local llm connection status
+                  4. give pinecone embed count before embedding the data
+                  5. upload the data to pinecone and status
+                  6. give pinecone embed count after embedding the data
+    b. profileagent - to analyze the data and create insights
+                1. give profile success status
+                2. give profile report
+    c. planning agent - to create a planning to whether to viz agent or insight agent depending on the query
+    d. visualization agent - to create visualizations for the data (if selected by planning agent)
+    e. insights agent - to create insights based on the data (if selected by planning agent)
+    f. critique agent - to critique the first response given by the selected agent above
+    g. debate agent - debate on 1first response, critique response and debate it
+       ( show the final debate agent in rag chat box)
+    h. export agent - to export the data in various formats
+
+all above agents should have status and response in the right column horizontal card
+all are langchain agents and langgraph conected 1  to 2 to 3 to(4 or 5 ) to 6 to 7 
+
+13 a below wide card below 2 columns for viza o/p as chart (d3.js or chart.js) 
